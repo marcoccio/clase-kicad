@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Breadboard Power Supply")
+		(title "Fuente de alimentación para protoboard")
 		(date "2025-09-23")
 		(rev "v2.0")
 	)
@@ -943,7 +943,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "Breadboard Power Supply"
+	(gr_text "Fuente para protoboard"
 		(at 143.2052 80.9244 90)
 		(layer "B.SilkS")
 		(uuid "3e35fd95-dd99-4b4a-a12f-1d15b231e332")

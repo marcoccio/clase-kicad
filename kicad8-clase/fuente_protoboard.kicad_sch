@@ -5,7 +5,7 @@
 	(uuid "de8b8ccf-2c02-4b2b-a24a-c2944a451429")
 	(paper "A4")
 	(title_block
-		(title "Breadboard Power Supply Design")
+		(title "Fuente de alimentación para protoboard")
 		(date "2025-09-23")
 		(rev "2.0")
 		(company "Henry Munachimso")
@@ -2201,7 +2201,7 @@
 			)
 		)
 	)
-	(text "screw terminals flipped vertically so pin 1 \nbecomes ground (and stays below pin 2)\n"
+	(text "borneras espejadas verticalmente para que el pin 1\nsea GND (y quede debajo del pin 2)\n"
 		(exclude_from_sim no)
 		(at 239.268 144.272 0)
 		(effects
@@ -2212,7 +2212,7 @@
 		)
 		(uuid "028266c0-a61a-45bb-be7d-f70e89522eba")
 	)
-	(text "Input & 5V circuit"
+	(text "Entrada y circuito de 5V"
 		(exclude_from_sim no)
 		(at 46.736 31.242 0)
 		(effects
@@ -2223,7 +2223,7 @@
 		)
 		(uuid "2332e8de-f9b6-4b6c-a485-1651100c5e0e")
 	)
-	(text "3.3V Circuit"
+	(text "Circuito de 3.3V"
 		(exclude_from_sim no)
 		(at 51.816 103.632 0)
 		(effects
@@ -2234,7 +2234,7 @@
 		)
 		(uuid "b10b946e-4ff8-4a22-bc35-c743e3fea916")
 	)
-	(text "Output & Switches"
+	(text "Salidas y selectores"
 		(exclude_from_sim no)
 		(at 215.138 41.656 0)
 		(effects

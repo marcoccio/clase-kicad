@@ -1,18 +1,18 @@
-# Bill of Materials (BOM)
+# Lista de materiales (BOM)
 
-| Ref | Component            | Value   | Package  | Notes                         |
-|-----|----------------------|---------|----------|-------------------------------|
-| U1  | Voltage Regulator    | LM7805  | TO-220   | Fixed 5V regulator            |
-| U2  | Voltage Regulator    | LM317   | TO-220   | Configured for 3.3V output    |
-| J1  | Barrel Jack Connector| —       | DC Jack  | Power input                   |
-| SW1 | Slide Switch         | SW_Wuerth       | SPDT     | Select voltage (rail 1)       |
-| S2, S3 | Slide Switch         | EG1218       | SPDT     | Select voltage (rail 2)       |
-| J1  | Male Header          | 2x3     | 2.54mm   | Breadboard left rail          |
-| J2  | Male Header          | 2x3     | 2.54mm   | Breadboard right rail         |
-| C1  | Capacitor            | 10µF  | Radial   | Input filter (LM7805)         |
-| C2  | Capacitor            | 0.1µF   | Radial   | Output filter (LM7805)        |
-| C3  | Capacitor            | 1µF   | Radial   | Output filter (LM317)         |
-| R1  | Resistor             | 330Ω       | Axial    | Current limiting for LED           |
-| R2, R3  | Resistors             | 330, 560Ω       | Axial    | LM317 set resistors            |
-| D1  | LED | 5.0 mm | - | Power indicator LED |
+| Ref | Componente | Valor | Encapsulado | Notas |
+|-----|------------|-------|-------------|-------|
+| U1  | Regulador de tensión | LM7805 | TO-220 | Regulador fijo de 5V |
+| U2  | Regulador de tensión | LM317 | TO-220 | Configurado para salida de 3.3V |
+| J1  | Conector jack de alimentación (barrel jack) | — | DC Jack | Entrada de alimentación |
+| SW1 | Interruptor deslizante | SW_Wuerth | SPDT | Seleccionar tensión (línea de alimentación de la protoboard 1) |
+| S2, S3 | Interruptor deslizante | EG1218 | SPDT | Seleccionar tensión (línea de alimentación de la protoboard 2) |
+| J1  | Tira de pines macho | 2x3 | 2.54mm | Línea de alimentación izquierda de la protoboard |
+| J2  | Tira de pines macho | 2x3 | 2.54mm | Línea de alimentación derecha de la protoboard |
+| C1  | Capacitor | 10µF | Radial | Filtro de entrada (LM7805) |
+| C2  | Capacitor | 0.1µF | Radial | Filtro de salida (LM7805) |
+| C3  | Capacitor | 1µF | Radial | Filtro de salida (LM317) |
+| R1  | Resistor | 330Ω | Axial | Limitador de corriente para el LED |
+| R2, R3 | Resistores | 330, 560Ω | Axial | Resistores de ajuste del LM317 |
+| D1  | LED | 5.0 mm | - | LED indicador de alimentación |
 
