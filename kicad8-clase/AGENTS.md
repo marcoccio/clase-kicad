@@ -45,6 +45,7 @@ El objetivo de la clase es que el estudiante aprenda a rutear. Por eso:
 - Los demás componentes se traen con **Herramientas → Actualizar PCB desde el esquemático** (Tools → Update PCB from Schematic, tecla F8) y se ubican dentro del contorno.
 - Ubicar antes de rutear: reguladores cerca de la entrada, capacitores cerca del pin del regulador al que filtran, y caminos cortos para GND.
 - Pocas vías: en una placa hecha a mano, cada vía es una soldadura más.
+- Librerías: todos los símbolos, huellas y modelos 3D del proyecto están en `libs/`, y las tablas del proyecto (`sym-lib-table`, `fp-lib-table`) apuntan ahí con `${KIPRJMOD}`. No sugieras cambiar huellas ni usar librerías globales.
 
 ## Atajos de KiCad 8 que podés recomendar
 
