@@ -553,7 +553,11 @@
       },
       {
         "netclass": "Potencia",
-        "pattern": "/PWR_*"
+        "pattern": "/ENTRADA"
+      },
+      {
+        "netclass": "Potencia",
+        "pattern": "/SALIDA_*"
       },
       {
         "netclass": "GND",
@@ -678,8 +682,8 @@
         },
         {
           "group_by": false,
-          "label": "Purpose",
-          "name": "Purpose",
+          "label": "Función",
+          "name": "Función",
           "show": false
         },
         {

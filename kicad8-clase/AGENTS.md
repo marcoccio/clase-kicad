@@ -21,13 +21,13 @@ El objetivo de la clase es que el estudiante aprenda a rutear. Por eso:
 
 ## Datos del proyecto (no los cambies)
 
-**Nets:** `12V`, `PWR_input`, `5V`, `3.3V`, `PWR_OUT_TOP`, `PWR_OUT_DOWN`, `GND`, `LED`, `ADJ`.
+**Nets:** `12V`, `ENTRADA`, `5V`, `3.3V`, `SALIDA_SUP`, `SALIDA_INF`, `GND`, `LED`, `ADJ`.
 
 **Clases de red** (se asignan solas por el nombre de la net):
 
 | Clase | Nets | Ancho de pista | Separación |
 |---|---|---|---|
-| Potencia | 12V, 5V, 3.3V, PWR_* | 1,5 mm | 0,6 mm |
+| Potencia | 12V, ENTRADA, 5V, 3.3V, SALIDA_* | 1,5 mm | 0,6 mm |
 | GND | GND | 1,5 mm | 0,6 mm |
 | Default | LED, ADJ | 0,8 mm | 0,5 mm |
 
@@ -35,7 +35,7 @@ El objetivo de la clase es que el estudiante aprenda a rutear. Por eso:
 
 **Reglas personalizadas** (`fuente_protoboard.kicad_dru`):
 - Pistas de al menos 1 mm en la cara superior (F.Cu).
-- 0,8 mm de separación alrededor de las pistas de `12V` y `PWR_input`.
+- 0,8 mm de separación alrededor de las pistas de `12V` y `ENTRADA`.
 - Vías con agujero de al menos 0,9 mm y anillo de al menos 0,5 mm, porque se hacen soldando un alambre.
 
 ## Criterios de la clase

@@ -82,12 +82,12 @@
 	(net 2 "GND")
 	(net 3 "/5V")
 	(net 4 "/3.3V")
-	(net 5 "Net-(D1-A)")
-	(net 6 "/PWR_OUT_TOP")
-	(net 7 "/PWR_input")
-	(net 8 "Net-(U2-ADJ)")
+	(net 5 "/LED")
+	(net 6 "/SALIDA_SUP")
+	(net 7 "/ENTRADA")
+	(net 8 "/ADJ")
 	(net 9 "unconnected-(SW1-C-Pad2)")
-	(net 10 "/PWR_OUT_DOWN")
+	(net 10 "/SALIDA_INF")
 	(footprint "fuente_protoboard:PinHeader_1x02_P2.54mm_Vertical"
 		(version 20240108)
 		(layer "F.Cu")
@@ -106,7 +106,7 @@
 						)
 				)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Tira de pines 1x2"
 				(at 0 4.87 0)
 				(layer "F.Fab")
 				(uuid "38fef59b-958b-45b7-8820-2d51d2463f7b")
@@ -331,7 +331,7 @@
 				(layers "*.Cu" "*.Mask")
 				(remove_unused_layers no)
 				(uuid "09ceeb43-9fac-40b4-a3bb-4f36cdd20ed2")
-			(net 6 "/PWR_OUT_TOP")
+			(net 6 "/SALIDA_SUP")
 		)
 		(model "${KIPRJMOD}/libs/3dmodels/PinHeader_1x02_P2.54mm_Vertical.step"
 				(offset
@@ -366,7 +366,7 @@
 						)
 				)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Tira de pines 1x2"
 				(at 0 4.87 0)
 				(layer "F.Fab")
 				(uuid "38fef59b-958b-45b7-8820-2d51d2463f7b")
@@ -591,7 +591,7 @@
 				(layers "*.Cu" "*.Mask")
 				(remove_unused_layers no)
 				(uuid "09ceeb43-9fac-40b4-a3bb-4f36cdd20ed2")
-			(net 10 "/PWR_OUT_DOWN")
+			(net 10 "/SALIDA_INF")
 		)
 		(model "${KIPRJMOD}/libs/3dmodels/PinHeader_1x02_P2.54mm_Vertical.step"
 				(offset
@@ -931,30 +931,6 @@
 			(justify left top)
 		)
 	)
-	(gr_text "Fuente para protoboard"
-		(at 143.2052 80.9244 90)
-		(layer "B.SilkS")
-		(uuid "3e35fd95-dd99-4b4a-a12f-1d15b231e332")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify bottom mirror)
-		)
-	)
-	(gr_text "Henry Munachimso"
-		(at 143.8656 100.584 90)
-		(layer "B.SilkS")
-		(uuid "8470fe35-9dae-46fb-b2c6-856a1f34c74b")
-		(effects
-			(font
-				(size 1.3 1.3)
-				(thickness 0.1)
-			)
-			(justify left bottom mirror)
-		)
-	)
 	(gr_text "v1.0"
 		(at 132.1308 92.3544 90)
 		(layer "B.SilkS")
@@ -965,6 +941,18 @@
 				(thickness 0.1)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Fuente para protoboard"
+		(at 143.2052 80.9244 90)
+		(layer "B.SilkS")
+		(uuid "3e35fd95-dd99-4b4a-a12f-1d15b231e332")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify bottom mirror)
 		)
 	)
 )

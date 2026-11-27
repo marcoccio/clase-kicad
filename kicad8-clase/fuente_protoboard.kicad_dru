@@ -10,7 +10,7 @@
 
 # 2. La entrada de 12 V lleva más separación que el resto.
 (rule "Separacion entrada 12V"
-	(condition "A.Type == 'Track' && (A.NetName == '/12V' || A.NetName == '/PWR_input')")
+	(condition "A.Type == 'Track' && (A.NetName == '/12V' || A.NetName == '/ENTRADA')")
 	(constraint clearance (min 0.8mm)))
 
 # 3. Las vías se hacen con un alambre soldado: agujero y anillo grandes.
