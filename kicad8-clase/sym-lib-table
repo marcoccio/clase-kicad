@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "EG1218")(type "KiCad")(uri "${KIPRJMOD}/libs/EG1218.kicad_sym")(options "")(descr "Switch EG1218 (proyecto original)"))
+)

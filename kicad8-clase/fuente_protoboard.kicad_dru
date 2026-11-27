@@ -1,0 +1,24 @@
+(version 1)
+
+# Reglas personalizadas para fabricar por planchado (toner).
+# Se editan en Archivo > Configuración de placa > Reglas personalizadas.
+
+# 1. La cara superior (F.Cu) es solo para puentes cortos: pistas anchas.
+(rule "Puentes en cara superior"
+	(layer F.Cu)
+	(constraint track_width (min 1.0mm)))
+
+# 2. La entrada de 12 V lleva más separación que el resto.
+(rule "Separacion entrada 12V"
+	(condition "A.Type == 'Track' && (A.NetName == '/12V' || A.NetName == '/PWR_input')")
+	(constraint clearance (min 0.8mm)))
+
+# 3. Las vías se hacen con un alambre soldado: agujero y anillo grandes.
+(rule "Vias para alambre"
+	(condition "A.Type == 'Via'")
+	(constraint hole_size (min 0.9mm))
+	(constraint annular_width (min 0.5mm)))
+
+# 4. Nada de cobre cerca del borde: el corte a mano no es preciso.
+(rule "Borde de placa"
+	(constraint edge_clearance (min 1.0mm)))

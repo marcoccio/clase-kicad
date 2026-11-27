@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "EG1218 SPDT Switch")(type "KiCad")(uri "${KIPRJMOD}/libs/EG1218.pretty")(options "")(descr "Switch EG1218 (proyecto original)"))
+)
